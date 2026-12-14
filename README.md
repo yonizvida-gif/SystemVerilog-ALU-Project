@@ -97,7 +97,7 @@ Measured using Synopsys VCS to track Statement Coverage, Branch Coverage, and To
 
 ### Verification Metrics
 * **20,000+** CRV transactions executed.
-* **3+** functional RTL bugs identified and debugged.
+* **3** functional RTL bugs identified and debugged.
 * **100%** functional coverage achieved.
 * **100%** code coverage achieved.
 * **Zero** Scoreboard mismatches after verification closure.
