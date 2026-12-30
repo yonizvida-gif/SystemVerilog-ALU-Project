@@ -22,7 +22,6 @@ module MEMORY #(parameter DATA_WIDTH = 8, parameter RES_WIDTH = 2*DATA_WIDTH, pa
   
 	always @(posedge clk or posedge reset) begin
 		if(reset) begin
-			rd_data <= 0;
 			temp <= 0;
 			foreach(mem_reg[i])
 				mem_reg[i] <= DATA_WIDTH'('b0);
