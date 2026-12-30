@@ -85,7 +85,7 @@ Measured using Synopsys VCS to track Statement Coverage, Branch Coverage, and To
 
 ### Coverage Closure
 * **100%** Functional Coverage closure
-* **99.31%** Code Coverage closure (Statement, Branch, Toggle)
+* **99.31%** overall code coverage score (Line 97.92%, Toggle 100%)
 
 ![Coverage Report](image/Coverage_Summary.png)
 *Figure: Functional and Code coverage metrics summary.*
@@ -97,7 +97,10 @@ Measured using Synopsys VCS to track Statement Coverage, Branch Coverage, and To
 
 ### Verification Metrics
 * **20,000+** CRV transactions executed.
-* **3** functional RTL bugs identified and debugged.
+* **3** functional RTL bugs identified and fixed:
+  * **Read latency:** read data did not appear on the output one clock cycle after the read, as the spec requires.
+  * **Divide by zero:** the RTL did not handle division by zero, although the spec defines it.
+  * **Reset type:** reset was synchronous, while the spec requires an asynchronous reset. Reproduced with a directed test (`reset_test.sv`).
 * **100%** functional coverage achieved.
 * **99.31%** code coverage achieved.
 * **Zero** Scoreboard mismatches after verification closure.
