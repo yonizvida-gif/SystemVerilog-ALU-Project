@@ -36,9 +36,9 @@ module MEMORY #(parameter DATA_WIDTH = 8, parameter RES_WIDTH = 2*DATA_WIDTH, pa
 	end
 
 	always @(posedge clk or posedge reset) begin
-		if(reset) begin
+		if(reset) 
 			rd_data <= 0;
-		end
+		else
 		rd_data <= temp;
 	end
 
