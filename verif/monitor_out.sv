@@ -1,10 +1,10 @@
 class monitor_out;
 
-    virtual alu_mem_if.tb_mp vinf;
+    virtual alu_mem_if vinf;
     mailbox mon_out2scb;
 	mailbox mon_out2cov;
   
-    function new(virtual alu_mem_if.tb_mp vinf, mailbox mon_out2scb, mailbox mon_out2cov);
+    function new(virtual alu_mem_if vinf, mailbox mon_out2scb, mailbox mon_out2cov);
         this.vinf = vinf;
         this.mon_out2scb = mon_out2scb;
 		this.mon_out2cov = mon_out2cov;
