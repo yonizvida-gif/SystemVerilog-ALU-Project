@@ -7,7 +7,7 @@ class driver;
   
 	virtual alu_mem_if vinf;
   
-	function new(virtual alu_mem_if.tb_mp vinf,mailbox gen2driv);
+	function new(virtual alu_mem_if vinf,mailbox gen2driv);
 		this.vinf = vinf;
 		this.gen2driv = gen2driv;
 	endfunction
