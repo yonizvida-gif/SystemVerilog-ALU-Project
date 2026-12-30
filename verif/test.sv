@@ -1,7 +1,7 @@
 class test;
   
 
-	virtual alu_mem_if vinf;
+	virtual alu_mem_if intf;
 
 	environment env;
   
