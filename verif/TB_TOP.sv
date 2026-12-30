@@ -46,7 +46,7 @@ module tb_top;
     end
     
     initial begin
-		test tb = new(intf.tb_mp);
+		test tb = new(intf);
 		
 		@(negedge clk);
 		-> rst_en;
