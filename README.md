@@ -85,7 +85,7 @@ Measured using Synopsys VCS to track Statement Coverage, Branch Coverage, and To
 
 ### Coverage Closure
 * **100%** Functional Coverage closure
-* **100%** Code Coverage closure (Statement, Branch, Toggle)
+* **99.31%** Code Coverage closure (Statement, Branch, Toggle)
 
 ![Coverage Report](image/Coverage_Summary.png)
 *Figure: Functional and Code coverage metrics summary.*
@@ -99,7 +99,7 @@ Measured using Synopsys VCS to track Statement Coverage, Branch Coverage, and To
 * **20,000+** CRV transactions executed.
 * **3** functional RTL bugs identified and debugged.
 * **100%** functional coverage achieved.
-* **100%** code coverage achieved.
+* **99.31%** code coverage achieved.
 * **Zero** Scoreboard mismatches after verification closure.
 
 ![Waveform Analysis](image/Waveform.png)
