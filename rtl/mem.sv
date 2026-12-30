@@ -20,7 +20,7 @@ module MEMORY #(parameter DATA_WIDTH = 8, parameter RES_WIDTH = 2*DATA_WIDTH, pa
 	assign op =  mem_reg[2][2:0]; 
 	assign execute =  mem_reg[3][0]; 
   
-	always @(posedge clk) begin
+	always @(posedge clk or posedge reset) begin
 		if(reset) begin
 			rd_data <= 0;
 			temp <= 0;
