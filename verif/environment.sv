@@ -7,7 +7,7 @@ class environment ;
 	scoreboard scor;
 	alu_cover cov;
   
-	virtual alu_mem_if.tb_mp vinf;
+	virtual alu_mem_if vinf;
 	mailbox gen2driv;
 	mailbox mon_in2scb;
 	mailbox mon_out2scb;
@@ -16,7 +16,7 @@ class environment ;
   
 
   
-	function new(virtual alu_mem_if.tb_mp vinf);
+	function new(virtual alu_mem_if vinf);
         this.vinf = vinf;
 	
 		gen2driv    = new();
