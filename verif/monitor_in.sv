@@ -1,8 +1,8 @@
 class monitor_in;
-	virtual alu_mem_if.tb_mp vinf;
+	virtual alu_mem_if vinf;
 	mailbox mon_in2scb; 
 	mailbox mon_in2cov;
-	function new(virtual alu_mem_if.tb_mp vinf, mailbox mon_in2scb, mailbox mon_in2cov);
+	function new(virtual alu_mem_if vinf, mailbox mon_in2scb, mailbox mon_in2cov);
         this.vinf = vinf;
         this.mon_in2scb = mon_in2scb;
 		this.mon_in2cov = mon_in2cov;
