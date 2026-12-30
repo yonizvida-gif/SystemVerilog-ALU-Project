@@ -1,11 +1,11 @@
 class test;
   
 
-	virtual alu_mem_if.tb_mp intf;
+	virtual alu_mem_if vinf;
 
 	environment env;
   
-	function new(virtual alu_mem_if.tb_mp intf);
+	function new(virtual alu_mem_if intf);
 		this.intf = intf;
 	endfunction
   
